@@ -35,7 +35,7 @@ if [ -n "$TARGETS" ]; then
     echo
 
     echo "Running gofmt:"
-    cmd="gofmt -s -w ${TARGETS}"
+    cmd="gofmt  -w ${TARGETS}"
     echo "$cmd"
     $cmd
     echo
